@@ -1,0 +1,23 @@
+{
+  "name": "beta-testing-sdk",
+  "version": "1.0.0",
+  "description": "Beta Testing SDK for React Native",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "react-native",
+    "beta",
+    "testing",
+    "sdk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.60.0"
+  }
+}

@@ -1,0 +1,11 @@
+---
+name: main-rules
+description: This is a new rule
+---
+
+- 实现始终参考FEATURES.md中的需求描述
+- 始终确保各项目可运行成功
+- demo工程启动后可以直接进行测试
+- 每次对话都将用户输入的文本缓存到ChatCache.md，如果上下文丢失可以从此文件中寻找
+- 实现的时候不要导入任何第三方库，都需要使用系统api实现
+- iOS和Android sdk的功能需要完全一致
